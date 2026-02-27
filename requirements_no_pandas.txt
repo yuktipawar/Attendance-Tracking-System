@@ -1,0 +1,22 @@
+# Smart Attendance System Dependencies (No Pandas Version)
+# Install with: pip install -r requirements_no_pandas.txt
+
+# Computer Vision
+opencv-python>=4.5.0
+opencv-contrib-python>=4.5.0
+
+# Image Processing
+pillow>=8.0.0
+numpy>=1.21.0
+
+# GUI (usually included with Python)
+# tkinter - comes with Python standard library
+
+# Database (included with Python)
+# sqlite3 - comes with Python standard library
+
+# CSV handling (included with Python)
+# csv - comes with Python standard library
+
+# No pandas or openpyxl required!
+# This version uses only built-in Python libraries for data handling
